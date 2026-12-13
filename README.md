@@ -44,3 +44,4 @@ Completed – Exploratory Data Analysis (EDA).
 ## Project Preview
 ## Restaurant Sales Trend
 ![Restaurant Sales Trend](Sales-by-day.png)
+Average-bill-by-party-size-chart
