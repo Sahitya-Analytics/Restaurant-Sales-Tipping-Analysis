@@ -19,6 +19,8 @@ Tools & Technologies
 - Google Colab
 
 Data Cleaning
+### Average bill by party size
+![Average bill by part sixe](Average-bill-by-part-size-chart)
 
 - Checked for missing values.
 - Identified and removed 1 duplicate record.
