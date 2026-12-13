@@ -39,3 +39,6 @@ The analysis highlights important sales and customer trends. The restaurant can 
 Project Status
 
 Completed – Exploratory Data Analysis (EDA).
+## Project Preview
+## Restaurant Sales Trend
+![Restaurant Sales Trend](Sales-by-day.png)
